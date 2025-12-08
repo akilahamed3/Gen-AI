@@ -1,0 +1,32 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*.so
+
+# --- Virtual Environments (Crucial) ---
+# Ignores all common names for virtual envs so you don't commit thousands of library files
+venv/
+.venv/
+env/
+
+# --- Security (VERY IMPORTANT) ---
+# Never commit your API keys
+.env
+.env.local
+.streamlit/secrets.toml
+
+# --- Jupyter Notebooks ---
+# Ignores the autosave backups
+.ipynb_checkpoints/
+
+# --- macOS System Files ---
+.DS_Store
+
+# --- VS Code ---
+.vscode/
+
+# --- Database Storage ---
+# ChromaDB creates this folder to store your vectors. 
+# It is usually too large and binary-heavy for GitHub.
+vectorstore/
+chroma.sqlite3
